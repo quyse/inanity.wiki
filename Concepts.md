@@ -41,6 +41,6 @@ Methods (and classes too) in Inanity tend to be simple and do only one thing (bu
 
 There are some exceptions of no-null rule. Firstly, getter methods are allowed to return null pointers when it is reasonable. Secondly, methods which name begins with "Try" might return null object in case of failure. (They might throw an exception either in case of serious unexpected problem). "Try" methods are here for performance reasons, and exists in cases where errors are frequent and expected.
 
-There are macros for throwing exceptions. The `THROW_PRIMARY_EXCEPTION` macro throws an exception with description string. The `THROW_SECONDARY_EXCEPTION` throws an exception with description string and pointer to inner exception. Most methods in Inanity catches exceptions from subcalls and wraps them to their secondary exceptions to form so-called exception stack. That stack can be catched in topmost level and displayed to user or sent to the developer for investigation.
+There are macros for throwing exceptions. The `THROW` macro throws an exception with description string. The `THROW_SECONDARY` throws an exception with description string and pointer to inner exception. Most methods in Inanity catches exceptions from subcalls and wraps them to their secondary exceptions to form so-called exception stack. That stack can be catched in topmost level and displayed to user or sent to the developer for investigation.
 
 All Inanity code throws only `Exception*` type. When catching it, you should place it into `ptr` in order to free it correctly.
