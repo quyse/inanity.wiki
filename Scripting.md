@@ -1,8 +1,8 @@
-# Introduction
+## Introduction
 
 Inanity supports only [Lua](http://www.lua.org/) integration for now. Despite that, the *general* meta framework is implemented to allow adding support for other languages easy. There are plans for adding integration with [V8 Javascript Engine](https://code.google.com/p/v8/) and [Python](http://www.python.org/).
 
-# Scripting Concepts
+## Scripting Concepts
 
 Inanity meta system allows to describe and store information about C++ classes and methods. Using this information, script system can expose these C++ things into script's entities.
 

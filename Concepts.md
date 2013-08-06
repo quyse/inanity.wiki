@@ -1,4 +1,4 @@
-# Principles
+## Principles
 
 The main goals of Inanity design are:
 
@@ -9,15 +9,15 @@ The main goals of Inanity design are:
 
 In a few words, Inanity is an attempt to make a framework balancing between C++'s performance and C#'s safety.
 
-# Implementation
+## Implementation
 
-## Code Layout
+### Code Layout
 
 All Inanity code is located in the C++ namespace `Inanity` and sub-namespaces, such as `Inanity::Graphics` or `Inanity::Crypto`. No code is located in the default namespace.
 
 All header files `#include` a minimal set of required headers. Header files use forward declarations whenever possible. Full set of headers are included only in `.cpp` files. Headers which define templates are sometimes additionally separated into `.hpp` and `.ipp` files, with template declarations in `.hpp`, and template definitions in `.ipp`. This method allows for mutual reuse templates in different files.
 
-## Objects and Smart Pointers
+### Objects and Smart Pointers
 
 Almost all non-POD types in Inanity are derived from `Inanity::Object` class. That allows storing pointers to objects of these classes in the smart pointer class `Inanity::ptr<T>`. Most methods in Inanity accept and return `ptr`'s, and not plain C++ pointers.
 
@@ -31,7 +31,7 @@ Note that some classes allow allocation on stack for performance reasons, but yo
 
 Also note that although `Object::operator new` *is* thread safe, `Object`'s and `ptr`'s themselves *are not* (except when a class explicitly states thread safety). As usual, you have to use synchronization primitives in order to operate them from more than one thread.
 
-## Objects Ideology
+### Objects Ideology
 
 Inanity are written with [RAII](http://en.wikipedia.org/wiki/Resource_Acquisition_Is_Initialization) idiom in mind. All objects are initialized when they are created, and are uninitialized when they are destroyed. There is no such thing as "uninitialized" object (except explicitly stated rare cases, when object deinitialization can happen without our permission, such as network sockets). So, for example, the disk file class has no method `Close`: to close the file just release all `ptr` references to it.
 
