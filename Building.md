@@ -2,7 +2,7 @@ Inanity builds with a lightweight home-made build utility [ice-cpp](https://gith
 
 For now you should manually create directories which are used to place building artifacts. To create them, issue the following command:
 
-    mkdir {archi,deps/{bullet,glew,libpng,lua,sqlite},}/{debug,release}
+    mkdir {{archi,deps/{bullet,glew,libpng,lua,sqlite}}/,}{debug,release}
 
 After that you can build Inanity libraries. Full list of libraries are located in `/configure.js`, which controls build process. For example, you can build a debug version of the base library (`libinanity-base`) with the following command:
 
