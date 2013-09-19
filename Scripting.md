@@ -1,6 +1,6 @@
 ## Introduction
 
-Inanity supports only [Lua](http://www.lua.org/) integration for now. Despite that, the *general* meta framework is implemented to allow adding support for other languages easy. There are plans for adding integration with [V8 Javascript Engine](https://code.google.com/p/v8/) and [Python](http://www.python.org/).
+At the moment Inanity supports [Lua](http://www.lua.org/) and [V8 Javascript Engine](https://code.google.com/p/v8/) integration for now. Despite that, the *general* meta framework is implemented to allow adding support for other languages easy.
 
 ## Scripting Concepts
 
