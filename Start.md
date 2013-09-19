@@ -9,12 +9,11 @@ Inanity is a cross-platform C++ game engine. It aims to provide full, abstract-f
 * Fully abstracted [graphics pipeline](Graphics) with DirectX 11 and OpenGL bindings;
 * Cross-API native C++ shader language;
 * Platform bindings for Windows (user input via Raw Input, native windowing);
-* Compile-time scripting autobindings to C++ classes ([Lua](http://www.lua.org/) is only supported for now);
+* Compile-time scripting autobindings to C++ classes (for now [Lua](http://www.lua.org/) and [V8 Javascript Engine](https://code.google.com/p/v8/) are supported);
 * Simple physics (integration with [bullet](http://bulletphysics.org/ bullet)).
 
 ## Work-in-progress
 
-* Python and Javascript scripting in addition to Lua;
 * Networking framework (via [Boost.Asio](http://www.boost.org/libs/asio/ Boost.Asio));
 * Platform bindings for Linux (native user input & X.org windowing);
 * 3D sounds and audio streaming via XAudio2 (Windows) or OpenAL.
