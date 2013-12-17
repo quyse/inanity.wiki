@@ -2,7 +2,13 @@ Inanity builds with a lightweight home-made build utility [ice-cpp](https://gith
 
 For now you should manually create directories which are used to place building artifacts. To create them, issue the following command:
 
-    mkdir {{archi,deps/{bullet,glew,libpng,lua,sqlite}}/,}{debug,release}
+    mkdir {{deps/{bullet,freetype,glew,harfbuzz,libogg,libpng,libvorbis,lua,sqlite,zlib}}/,}{debug,release}
+
+Most dependencies are packaged somewhere into deps directory, sometimes as git submodules. Ensure that you've done `git submodule init`/`git submodule update`.
+
+V8 library is not building by ice-cpp for now, you should build it manually.
+
+Some Inanity libraries require [Boost](http://www.boost.org/). You have to install it for your compiler by yourself.
 
 After that you can build Inanity libraries. Full list of libraries are located in `/configure.js`, which controls build process. For example, you can build a debug version of the base library (`libinanity-base`) with the following command:
 
