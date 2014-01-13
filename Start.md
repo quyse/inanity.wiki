@@ -4,16 +4,17 @@ Inanity is a cross-platform C++ game engine. It aims to provide full, abstract-f
 
 ## Features
 
-* Builds on Windows and Linux;
+* Builds and works on Windows and Linux;
 * Base framework (memory, filesystems, streams, compressing, threads);
 * Fully abstracted [graphics pipeline](Graphics) with DirectX 11 and OpenGL bindings;
 * Cross-API native C++ shader language;
 * Platform bindings for Windows (user input via Raw Input, native windowing);
-* Compile-time scripting autobindings to C++ classes (for now [Lua](http://www.lua.org/) and [V8 Javascript Engine](https://code.google.com/p/v8/) are supported);
-* Simple physics (integration with [bullet](http://bulletphysics.org/ bullet)).
+* Platform bindings for Linux (via SDL);
+* Low-level networking framework (via [Boost.Asio](http://www.boost.org/libs/asio/ Boost.Asio));
+* Compile-time abstracted bidirectional autobindings for scripts (for now [Lua](http://www.lua.org/), [V8 Javascript Engine](https://code.google.com/p/v8/) and [NPAPI Scripting](https://developer.mozilla.org/en-US/Add-ons/Plugins/Gecko_Plugin_API_Reference/Scripting_plugins) are supported);
+* Simple physics (integration with [bullet](http://bulletphysics.org/ bullet));
+* Proof-of-concept port to web with [Emscripten](/kripken/emscripten), for example see [F.A.R.S.H. demo](http://quyse.net/farsh/farsh.html).
 
 ## Work-in-progress
 
-* Networking framework (via [Boost.Asio](http://www.boost.org/libs/asio/ Boost.Asio));
-* Platform bindings for Linux (native user input & X.org windowing);
-* 3D sounds and audio streaming via XAudio2 (Windows) or OpenAL.
+* [Inanity Oil](/quyse/oil) - realtime collaboration editor. First real end-user tool :)
