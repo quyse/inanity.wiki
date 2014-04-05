@@ -2,7 +2,7 @@ Inanity builds with a lightweight home-made build utility [ice-cpp](https://gith
 
 For now you should manually create directories which are used to place building artifacts. To create them, issue the following command:
 
-    mkdir {{deps/{bullet,freetype,glew,harfbuzz,libogg,libpng,libvorbis,lua,sqlite,zlib}}/,}{debug,release}
+    mkdir {deps/{bullet,freetype,glew,harfbuzz,libogg,libpng,libvorbis,lua,sqlite,zlib}/,}{debug,release}
 
 Most dependencies are packaged somewhere into deps directory, sometimes as git submodules. Ensure that you've done `git submodule init`/`git submodule update`.
 
